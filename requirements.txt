@@ -1,0 +1,9 @@
+yt-dlp
+youtube-transcript-api
+google-genai
+python-dotenv
+typer
+rich
+pytchat
+opencv-python
+groq
